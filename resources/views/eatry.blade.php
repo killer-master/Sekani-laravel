@@ -127,7 +127,7 @@
                     <div class="col-12 col-md-6 col-lg-3">
                         <div class="card premium-menu-card h-100 border-0 overflow-hidden">
                             <div class="image-skeleton premium-card-image image-loading">
-                                <img src="{{ asset('assets/images/watermellon.webp') }}" alt="Beverage"
+                                <img src="{{ asset('assets/images/drink.jpg') }}" alt="Beverage"
                                     class="card-img-top premium-card-img" loading="lazy" decoding="async"
                                     data-skeleton-image>
                             </div>
@@ -947,7 +947,7 @@
 
             .premium-eatery-page .showcase-dish:hover {
                 transform: translateY(-4px);
-                box-shadow: 0 18px 40px rgba(37, 36, 31, .1);
+                box-shadow: 0 18px 40px #25241f1a;
             }
 
             .premium-eatery-page .showcase-dish[hidden],

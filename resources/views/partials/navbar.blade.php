@@ -339,6 +339,7 @@
                         </a>
                         <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="sekaniPreviewAccount">
                             @if (Auth::user()->role === 'admin')
+                                <li><a class="dropdown-item" href="{{ route('dashboard') }}">Dashboard</a></li>
                                 <li><a class="dropdown-item" href="{{ route('eatery.index') }}">Eatery</a></li>
                                 <li><a class="dropdown-item" href="{{ route('eaterycategory.index') }}">Eatery Categories</a></li>
                                 <li><a class="dropdown-item" href="{{ route('user.index') }}">User List</a></li>
